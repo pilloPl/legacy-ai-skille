@@ -1,0 +1,14 @@
+{
+ "repo": "~/repos/my-system",
+ "workdir": "~/Documents/representation-archaeology/my-system/<area>/entry-flows",
+ "extensions": [".java"],
+ "test_markers": ["/test/"],
+ "src_prefix": "",
+ "entities": [
+  {"name": "Group", "file": "module/src/main/java/.../model/Group.java",
+   "dao_files": ["module/src/main/java/.../dao/GroupDao.java", "module/src/main/java/.../dao/impl/GroupDaoImpl.java"]}
+ ],
+ "tables": [],
+ "project_rules": [],
+ "graph_db": null
+}
