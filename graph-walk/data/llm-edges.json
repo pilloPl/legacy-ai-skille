@@ -1,0 +1,322 @@
+[
+ {
+  "from": "event::EventRetryService::trySend",
+  "to": "event::PedestalCommunicationLogListener::handleEvent",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/EventRetryService.java:96",
+  "quote": "eventService.offer(event)",
+  "why": "The event is rebuilt from a stored EVENT_RETRY row, so its type comes from data; only BOOT_NOTIFICATION, SOCKET_STATE_NOTIFICATION and VENDOR_DATA events are ever saved there, and of those only BOOT_NOTIFICATION has a listener (PedestalCommunicationLogListener.Boot)."
+ },
+ {
+  "from": "power::PowerSectionService::isWithinSectionBudget",
+  "to": "power::NominalCurrentSumAlgorithm::isWithinBudget",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/power/PowerSectionService.java:128",
+  "quote": "algorithm.isWithinBudget(section, socket, activeSessions)",
+  "why": "getAlgorithm looks up the bean named in the section's algorithm-bean-name column, and the only SectionPowerAlgorithm bean is NominalCurrentSumAlgorithm (@Component \"nominalCurrentSum\")."
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::authorize",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::Authorize::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:50",
+  "quote": "handleRequest(PedestalLinkV3Handler.Authorize.class",
+  "why": "handleRequest looks up the handler registered under the given class and calls its processRequest, and Authorize.class maps to new PedestalLinkV3Handler.Authorize(this)."
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::boot",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::Boot::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:58",
+  "quote": "handleRequest(PedestalLinkV3Handler.Boot.class",
+  "why": "handleRequest calls processRequest on the handler registered for Boot.class."
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::heartbeat",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::Heartbeat::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:65",
+  "quote": "handleRequest(PedestalLinkV3Handler.Heartbeat.class",
+  "why": "handleRequest calls processRequest on the handler registered for Heartbeat.class."
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::supplyStarted",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::SupplyStarted::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:74",
+  "quote": "handleRequest(PedestalLinkV3Handler.SupplyStarted.class",
+  "why": "handleRequest calls processRequest on the handler registered for SupplyStarted.class."
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::supplyStopped",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::SupplyStopped::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:83",
+  "quote": "handleRequest(PedestalLinkV3Handler.SupplyStopped.class",
+  "why": "handleRequest calls processRequest on the handler registered for SupplyStopped.class."
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::socketStatus",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::SocketStatusHandler::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:93",
+  "quote": "PedestalLinkV3Handler.SocketStatusHandler.class",
+  "why": "handleRequest calls processRequest on the handler registered for SocketStatusHandler.class."
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::meterReadings",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::MeterReadings::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:101",
+  "quote": "handleRequest(PedestalLinkV3Handler.MeterReadings.class",
+  "why": "handleRequest calls processRequest on the handler registered for MeterReadings.class."
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::firmwareStatus",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::FirmwareStatus::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:110",
+  "quote": "handleRequest(PedestalLinkV3Handler.FirmwareStatus.class",
+  "why": "handleRequest calls processRequest on the handler registered for FirmwareStatus.class."
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::diagnosticsStatus",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::DiagnosticsStatus::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:120",
+  "quote": "PedestalLinkV3Handler.DiagnosticsStatus.class",
+  "why": "handleRequest calls processRequest on the handler registered for DiagnosticsStatus.class."
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::vendorData",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::VendorData::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:127",
+  "quote": "handleRequest(PedestalLinkV3Handler.VendorData.class",
+  "why": "handleRequest calls processRequest on the handler registered for VendorData.class."
+ },
+ {
+  "from": "demo::DemoPedestalSimulator::reportSupplyStopped",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::SupplyStopped::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-server/src/main/java/io/pillopl/demo/DemoPedestalSimulator.java:133",
+  "quote": "handleRequest(PedestalLinkV3Handler.SupplyStopped.class",
+  "why": "handleRequest calls processRequest on the handler registered for SupplyStopped.class."
+ },
+ {
+  "from": "demo::DemoPedestalSimulator::reportSupplyStarted",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::SupplyStarted::processRequest",
+  "kind": "dispatch",
+  "evidence": "campsite-server/src/main/java/io/pillopl/demo/DemoPedestalSimulator.java:147",
+  "quote": "handleRequest(PedestalLinkV3Handler.SupplyStarted.class",
+  "why": "handleRequest calls processRequest on the handler registered for SupplyStarted.class."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::startQrPay",
+  "to": "qrpay.state::QrPayStartRequestedState::remoteSupplyStart",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:156",
+  "quote": "state = state.remoteSupplyStart();",
+  "why": "The state comes from stateFactory.startProcess on a new START_REQUESTED row, for which QrPayStateFactory.getState creates QrPayStartRequestedState, which overrides remoteSupplyStart."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::stopQrPay",
+  "to": "qrpay.state::QrPayStopRequestedState::remoteSupplyStop",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:171",
+  "quote": "state = state.remoteSupplyStop();",
+  "why": "After stopRequested the state is reloaded from the stored row (state name from the database); STOP_REQUESTED gives QrPayStopRequestedState, the only override of remoteSupplyStop."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::cancelQrPayProcess",
+  "to": "qrpay.state::QrPayStopRequestedState::remoteSupplyStop",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:266",
+  "quote": "stateFactory.createState(processId).remoteSupplyStop();",
+  "why": "createState builds the state from the stored row's state name; after stopRequested that is STOP_REQUESTED, so QrPayStopRequestedState, the only override of remoteSupplyStop."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::cancelQrPayProcess",
+  "to": "qrpay.state::SocketStopReceivedState::requestCalculation",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:269",
+  "quote": "case SOCKET_STOP_RECEIVED -> takePriceOrFail(state.requestCalculation(), message);",
+  "why": "In the SOCKET_STOP_RECEIVED case (from the stored row) the factory creates SocketStopReceivedState, which overrides requestCalculation."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::cancelQrPayProcess",
+  "to": "qrpay.state::QrPayCalculationDoneState::close",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:271",
+  "quote": "case CALCULATION_DONE -> state.close();",
+  "why": "In the CALCULATION_DONE case (from the stored row) the factory creates QrPayCalculationDoneState, which overrides close."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::cancelQrPayProcess",
+  "to": "qrpay.state::SocketStartReceivedState::stopRequested",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:265",
+  "quote": "state.stopRequested();",
+  "why": "This case covers the stored state names SOCKET_START_RECEIVED, START_CONFIRMED and ERROR; for SOCKET_START_RECEIVED the factory creates SocketStartReceivedState, which overrides stopRequested (one of three targets chosen by data)."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::cancelQrPayProcess",
+  "to": "qrpay.state::QrPayStartConfirmedState::stopRequested",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:265",
+  "quote": "state.stopRequested();",
+  "why": "For the stored state name START_CONFIRMED the factory creates QrPayStartConfirmedState, which overrides stopRequested (one of three targets chosen by data)."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::cancelQrPayProcess",
+  "to": "qrpay.state::QrPayErrorState::stopRequested",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:265",
+  "quote": "state.stopRequested();",
+  "why": "For the stored state name ERROR the factory creates QrPayErrorState, which overrides stopRequested (one of three targets chosen by data)."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::takePriceOrFail",
+  "to": "qrpay.state::QrPayCalculationRequestedState::calculate",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:311",
+  "quote": "QrPayState priced = state.calculate();",
+  "why": "takePriceOrFail is called with a CALCULATION_REQUESTED state, which the factory creates as QrPayCalculationRequestedState, the only override of calculate."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::takePriceOrFail",
+  "to": "qrpay.state::QrPayCalculationDoneState::close",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:316",
+  "quote": "priced.close();",
+  "why": "close is called only when getStateName() is CALCULATION_DONE, which the factory creates as QrPayCalculationDoneState, the only override of close."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::onSupplyStarted",
+  "to": "qrpay.state::SocketStartWaitingState::supplyStarted",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:408",
+  "quote": "state = state.supplyStarted(supplySessionId, transactionId);",
+  "why": "awaitState builds the state from the stored row; the normal path is SOCKET_START_WAITING, which the factory creates as SocketStartWaitingState, and that class overrides supplyStarted."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::onSupplyStarted",
+  "to": "qrpay.state::SocketStartReceivedState::confirmStart",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:410",
+  "quote": "state.confirmStart();",
+  "why": "confirmStart is called only when the state name is SOCKET_START_RECEIVED, which maps to SocketStartReceivedState, the only override of confirmStart."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::onSupplyStopped",
+  "to": "qrpay.state::SocketStopWaitingState::supplyStopped",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:422",
+  "quote": "state = state.supplyStopped(supplySessionId, transactionId);",
+  "why": "awaitState builds the state from the stored row; the normal path is SOCKET_STOP_WAITING, which the factory creates as SocketStopWaitingState, and that class overrides supplyStopped."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::onSupplyStopped",
+  "to": "qrpay.state::SocketStopReceivedState::requestCalculation",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:426",
+  "quote": "state = state.requestCalculation();",
+  "why": "This line is reached only when the state name is SOCKET_STOP_RECEIVED, which maps to SocketStopReceivedState, the only override of requestCalculation."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::onSupplyStopped",
+  "to": "qrpay.state::QrPayCalculationRequestedState::calculate",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:429",
+  "quote": "state = state.calculate();",
+  "why": "The loop runs only while the state name is CALCULATION_REQUESTED, which maps to QrPayCalculationRequestedState, the only override of calculate."
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::onSupplyStopped",
+  "to": "qrpay.state::QrPayCalculationDoneState::close",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:440",
+  "quote": "state = state.close();",
+  "why": "close is called only when the state name is CALCULATION_DONE, which maps to QrPayCalculationDoneState, the only override of close."
+ },
+ {
+  "from": "card::HouseCardService::getHouseCardsForPedestal",
+  "to": "group::Group::getId",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/HouseCardService.java:88",
+  "quote": "pedestal.getGroup().getId()",
+  "why": "Pedestal.getGroup() returns io.pillopl.group.Group, so .getId() calls the Lombok getter Group::getId."
+ },
+ {
+  "from": "card::HouseCardMapper::toDTO",
+  "to": "group::Group::getDisplayName",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/HouseCardMapper.java:21",
+  "quote": "houseCard.getGroup().getDisplayName()",
+  "why": "HouseCard extends GroupAttribute, whose getGroup() returns Group, so the chained call goes to Group::getDisplayName."
+ },
+ {
+  "from": "card::CardMapper::toDTO",
+  "to": "group::Group::getDisplayName",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/CardMapper.java:31",
+  "quote": "guest.getGroup().getDisplayName()",
+  "why": "Guest.getGroup() returns Group (field private Group group), so the chained call goes to Group::getDisplayName."
+ },
+ {
+  "from": "group::GroupService::collectValidityErrors",
+  "to": "group::Group::getType",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/group/GroupService.java:126",
+  "quote": "pedestal.getGroup().getType()",
+  "why": "Pedestal.getGroup() returns Group, so .getType() calls Group::getType; the same chain also appears on lines 98 and 112 for user and guest."
+ },
+ {
+  "from": "group.attribute::CommunicationLogAttributeService::isPedestalLoggable",
+  "to": "group::Group::getId",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/group/attribute/CommunicationLogAttributeService.java:48",
+  "quote": "pedestal.getGroup().getId()",
+  "why": "Pedestal.getGroup() returns Group, so .getId() calls Group::getId."
+ },
+ {
+  "from": "group.attribute::WelcomeCardAdoptionService::checkAndAdopt",
+  "to": "group::Group::getId",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/group/attribute/WelcomeCardAdoptionService.java:91",
+  "quote": "pedestal.getGroup().getId()",
+  "why": "Pedestal.getGroup() returns Group, so .getId() calls Group::getId."
+ },
+ {
+  "from": "group.attribute::NotificationService::fetchNotification",
+  "to": "group::Group::getId",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/group/attribute/NotificationService.java:50",
+  "quote": "pedestal.getGroup().getId()",
+  "why": "Pedestal.getGroup() returns Group, so .getId() calls Group::getId."
+ },
+ {
+  "from": "group.attribute::WhitelistFilterService::findFiltersOfSubtree",
+  "to": "group::Group::getName",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/group/attribute/WhitelistFilterService.java:42",
+  "quote": "filter.getGroup().getName()",
+  "why": "WhitelistFilter extends GroupAttribute, whose getGroup() returns Group, so the comparator lambda calls Group::getName."
+ },
+ {
+  "from": "pricing::TariffApplicabilityService::findTariffOfMarket",
+  "to": "group::Group::getId",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pricing/TariffApplicabilityService.java:198",
+  "quote": "pedestal.getGroup().getId()",
+  "why": "Pedestal.getGroup() returns Group, so .getId() calls Group::getId."
+ },
+ {
+  "from": "pricing::TariffResolver::resolve",
+  "to": "group::Group::getId",
+  "kind": "dispatch",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pricing/TariffResolver.java:100",
+  "quote": "pedestal.getGroup().getId()",
+  "why": "Pedestal.getGroup() returns Group, so .getId() calls Group::getId (again on line 105)."
+ }
+]

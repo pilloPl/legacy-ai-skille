@@ -1,0 +1,1616 @@
+[
+ {
+  "from": "api::AdministrationApi::refreshUserSummary",
+  "to": "admin::AdministrationApiService::refreshUserSummary",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/AdministrationApi.java:26",
+  "when": "always"
+ },
+ {
+  "from": "api::CardApi::sendLocalCardList",
+  "to": "card::CardApiService::sendLocalCardList",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/CardApi.java:59",
+  "when": "always"
+ },
+ {
+  "from": "api::CommissioningApi::decommissionPedestal",
+  "to": "infrastructure::CommissioningApiService::decommissionPedestal",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/CommissioningApi.java:37",
+  "when": "always"
+ },
+ {
+  "from": "api::HouseCardApi::saveHouseCard",
+  "to": "card::HouseCardApiService::saveHouseCard",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/HouseCardApi.java:19",
+  "when": "always"
+ },
+ {
+  "from": "api::HouseCardApi::deleteHouseCard",
+  "to": "card::HouseCardApiService::deleteHouseCard",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/HouseCardApi.java:21",
+  "when": "always"
+ },
+ {
+  "from": "api::HouseCardApi::changeHouseCardStatus",
+  "to": "card::HouseCardApiService::changeHouseCardStatus",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/HouseCardApi.java:23",
+  "when": "always"
+ },
+ {
+  "from": "api::MonitoringApi::requestStatus",
+  "to": "monitoring::MonitoringApiService::requestStatus",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/MonitoringApi.java:46",
+  "when": "always"
+ },
+ {
+  "from": "api::MonitoringApi::resetFault",
+  "to": "monitoring::MonitoringApiService::resetFault",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/MonitoringApi.java:53",
+  "when": "always"
+ },
+ {
+  "from": "api::MonitoringApi::resendFaultMail",
+  "to": "monitoring::MonitoringApiService::resendFaultMail",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/MonitoringApi.java:58",
+  "when": "always"
+ },
+ {
+  "from": "api::QrPayApi::startQrPay",
+  "to": "qrpay::QrPayProcessSupervisor::startQrPay",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/QrPayApi.java:21",
+  "when": "always"
+ },
+ {
+  "from": "api::QrPayApi::stopQrPay",
+  "to": "qrpay::QrPayProcessSupervisor::stopQrPay",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/QrPayApi.java:26",
+  "when": "always"
+ },
+ {
+  "from": "api::QrPayConsoleApi::cancelQrPayProcess",
+  "to": "qrpay::QrPayProcessSupervisor::cancelQrPayProcess",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/QrPayConsoleApi.java:32",
+  "when": "always"
+ },
+ {
+  "from": "api::SupplyApi::startSupply",
+  "to": "supply::SupplyApiService::startSupply",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/SupplyApi.java:31",
+  "when": "always"
+ },
+ {
+  "from": "api::SupplyApi::stopSupply",
+  "to": "supply::SupplyApiService::stopSupply",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/SupplyApi.java:36",
+  "when": "always"
+ },
+ {
+  "from": "api::SupplyApi::closeStaleSession",
+  "to": "supply::SupplyApiService::closeStaleSession",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/SupplyApi.java:42",
+  "when": "always"
+ },
+ {
+  "from": "api::UserApi::createUser",
+  "to": "user::UserApiService::createUser",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/UserApi.java:23",
+  "when": "always"
+ },
+ {
+  "from": "api::UserApi::updateUser",
+  "to": "user::UserApiService::updateUser",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/UserApi.java:29",
+  "when": "always"
+ },
+ {
+  "from": "api::UserApi::setupAffiliateOwner",
+  "to": "user::UserApiService::setupAffiliateOwner",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/UserApi.java:31",
+  "when": "always"
+ },
+ {
+  "from": "api::UserApi::setPassword",
+  "to": "user::UserApiService::setPassword",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/UserApi.java:60",
+  "when": "always"
+ },
+ {
+  "from": "api::UserApi::changeUserStatus",
+  "to": "user::UserApiService::changeUserStatus",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/UserApi.java:65",
+  "when": "always"
+ },
+ {
+  "from": "api::UserApi::replaceUserRoles",
+  "to": "user::UserApiService::replaceUserRoles",
+  "evidence": "campsite-api/src/main/java/io/pillopl/api/UserApi.java:70",
+  "when": "always"
+ },
+ {
+  "from": "admin::AdministrationApiService::refreshUserSummary",
+  "to": "user::UserinfoSummaryService::refresh",
+  "evidence": "campsite-core/src/main/java/io/pillopl/admin/AdministrationApiService.java:130",
+  "when": "always"
+ },
+ {
+  "from": "card::Authorization::createCheckWelcomeCardAdoptionEvent",
+  "to": "event::WelcomeCardAdoptionListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/Authorization.java:55",
+  "when": "always"
+ },
+ {
+  "from": "card::Authorization::checkForCAMP84",
+  "to": "card::Authorization::createCheckWelcomeCardAdoptionEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/Authorization.java:62",
+  "when": "validationResult.getStatus() == ValidationStatus.CARD_NOT_ACCEPTED_AT_SITE",
+  "quote": "if (validationResult.getStatus() == ValidationStatus.CARD_NOT_ACCEPTED_AT_SITE) {",
+  "at": 60
+ },
+ {
+  "from": "card::Authorization::authenticate",
+  "to": "card::Authorization::checkForCAMP84",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/Authorization.java:73",
+  "when": "always"
+ },
+ {
+  "from": "card::Authorization::authenticate",
+  "to": "power::SectionPowerBudget::isWithinSectionBudget",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/Authorization.java:84",
+  "when": "validationResult.getStatus() == ValidationStatus.ACCEPTED and not validationResult.isHouseCardAccepted() and not supplySessionRegistry.hasConcurrentSession(socketLinkId, cardRfid)",
+  "quote": "} else if (!sectionPowerBudget.isWithinSectionBudget(socketLinkId)) {",
+  "at": 84
+ },
+ {
+  "from": "card::CardApiService::sendLocalCardList",
+  "to": "card::LocalCardListService::sendFull",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/CardApiService.java:174",
+  "when": "always"
+ },
+ {
+  "from": "card::HouseCardApiService::saveHouseCard",
+  "to": "card::HouseCardService::saveHouseCard",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/HouseCardApiService.java:63",
+  "when": "houseCard != null and not (houseCard.id() != null && houseCardService.getHouseCard(houseCard.id()) == null)",
+  "quote": "if (houseCard.id() != null && houseCardService.getHouseCard(houseCard.id()) == null) {",
+  "at": 60
+ },
+ {
+  "from": "card::HouseCardApiService::deleteHouseCard",
+  "to": "card::HouseCardService::deleteHouseCard",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/HouseCardApiService.java:77",
+  "when": "always"
+ },
+ {
+  "from": "card::HouseCardApiService::changeHouseCardStatus",
+  "to": "card::HouseCardService::activateHouseCard",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/HouseCardApiService.java:93",
+  "when": "active",
+  "quote": "boolean changed = active",
+  "at": 92
+ },
+ {
+  "from": "card::HouseCardService::saveHouseCard",
+  "to": "card::HouseCardService::triggerLocalListUpdate",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/HouseCardService.java:152",
+  "when": "houseCardType != null and rfid != null and not rfid.isBlank()",
+  "quote": "if (rfid == null || rfid.isBlank()) {",
+  "at": 131
+ },
+ {
+  "from": "card::HouseCardService::deleteHouseCard",
+  "to": "card::HouseCardService::triggerLocalListUpdate",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/HouseCardService.java:167",
+  "when": "houseCard != null and not houseCard.isDeleted()",
+  "quote": "if (houseCard == null || houseCard.isDeleted()) {",
+  "at": 161
+ },
+ {
+  "from": "card::HouseCardService::activateHouseCard",
+  "to": "card::HouseCardService::changeActive",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/HouseCardService.java:173",
+  "when": "always"
+ },
+ {
+  "from": "card::HouseCardService::triggerLocalListUpdate",
+  "to": "event::HouseCardChangedListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/HouseCardService.java:199",
+  "when": "always"
+ },
+ {
+  "from": "card::HouseCardService::changeActive",
+  "to": "card::HouseCardService::triggerLocalListUpdate",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/HouseCardService.java:286",
+  "when": "houseCard != null and not houseCard.isDeleted()",
+  "quote": "if (houseCard == null || houseCard.isDeleted()) {",
+  "at": 280
+ },
+ {
+  "from": "card::LocalCardListDistributionService::distribute",
+  "to": "mail::MailService::sendErrorMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/LocalCardListDistributionService.java:133",
+  "when": "!completed",
+  "quote": "if (!completed) {",
+  "at": 128
+ },
+ {
+  "from": "card::LocalCardListSender::sendLocalList",
+  "to": "pedestallink::PedestalLinkClientDispatcher::sendLocalList",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/LocalCardListSender.java:17",
+  "when": "always"
+ },
+ {
+  "from": "card::LocalCardListService::sendDifferential",
+  "to": "card::LocalCardListSender::sendLocalList",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/LocalCardListService.java:115",
+  "when": "always"
+ },
+ {
+  "from": "card::LocalCardListService::updateLocalListWith",
+  "to": "card::LocalCardListService::sendDifferential",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/LocalCardListService.java:215",
+  "when": "houseCard != null and for each pedestal in houseCardService.findPedestalsForHouseCard(houseCard)",
+  "quote": "for (Pedestal pedestal : houseCardService.findPedestalsForHouseCard(houseCard)) {",
+  "at": 213
+ },
+ {
+  "from": "card::LocalCardListService::sendFull",
+  "to": "card::LocalCardListSender::sendLocalList",
+  "evidence": "campsite-core/src/main/java/io/pillopl/card/LocalCardListService.java:91",
+  "when": "lla != null and list.capacity() != 0",
+  "quote": "if (list.capacity() == 0) {",
+  "at": 82
+ },
+ {
+  "from": "consumption::ConsumptionRecordMailService::suspectRecordCreated",
+  "to": "mail::MailService::sendTemplateMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/consumption/ConsumptionRecordMailService.java:58",
+  "when": "to != null and not to.isBlank()",
+  "quote": "if (to == null || to.isBlank()) {",
+  "at": 39
+ },
+ {
+  "from": "consumption::ConsumptionRecordWriteService::createConsumptionRecord",
+  "to": "consumption::ConsumptionRecordWriteService::notifySuspectRecord",
+  "evidence": "campsite-core/src/main/java/io/pillopl/consumption/ConsumptionRecordWriteService.java:176",
+  "when": "existing == null and suspect",
+  "quote": "if (suspect) {",
+  "at": 175
+ },
+ {
+  "from": "consumption::ConsumptionRecordWriteService::notifySuspectRecord",
+  "to": "consumption::SuspectRecordNotifier::suspectRecordCreated",
+  "evidence": "campsite-core/src/main/java/io/pillopl/consumption/ConsumptionRecordWriteService.java:312",
+  "when": "notifier != null",
+  "quote": "if (notifier == null) {",
+  "at": 306
+ },
+ {
+  "from": "consumption::SuspectRecordNotifier::suspectRecordCreated",
+  "to": "consumption::ConsumptionRecordMailService::suspectRecordCreated",
+  "evidence": "campsite-core/src/main/java/io/pillopl/consumption/SuspectRecordNotifier.java:9",
+  "when": "always"
+ },
+ {
+  "from": "event::CheckWelcomeCardAdoptionEvent::getPedestalCode",
+  "to": "event::EventAttribute::getStringValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/CheckWelcomeCardAdoptionEvent.java:16",
+  "when": "always"
+ },
+ {
+  "from": "event::EventRetryService::sendOrRetryLater",
+  "to": "event::EventRetryService::trySend",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/EventRetryService.java:41",
+  "when": "always"
+ },
+ {
+  "from": "event::EventRetryService::retryOpenEvents",
+  "to": "event::EventRetryService::trySend",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/EventRetryService.java:71",
+  "when": "maxAttempts >= 1 and for each retry in open",
+  "quote": "for (EventRetry retry : open) {",
+  "at": 68
+ },
+ {
+  "from": "event::EventRetryService::trySend",
+  "to": "event::PedestalCommunicationLogListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/EventRetryService.java:96",
+  "when": "always"
+ },
+ {
+  "from": "event::HouseCardChangedEvent::getHouseCardId",
+  "to": "event::EventAttribute::getLongValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/HouseCardChangedEvent.java:15",
+  "when": "always"
+ },
+ {
+  "from": "event::HouseCardChangedListener::handleEvent",
+  "to": "event::HouseCardChangedListener::handleEvent::<EventTask$anon@32>::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/HouseCardChangedListener.java:33",
+  "when": "always"
+ },
+ {
+  "from": "event::HouseCardChangedListener::handleEvent::<EventTask$anon@32>::handleEvent",
+  "to": "card::LocalCardListService::updateLocalListWith",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/HouseCardChangedListener.java:35",
+  "when": "always"
+ },
+ {
+  "from": "event::HouseCardChangedListener::handleEvent::<EventTask$anon@32>::handleEvent",
+  "to": "event::HouseCardChangedEvent::getHouseCardId",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/HouseCardChangedListener.java:35",
+  "when": "always"
+ },
+ {
+  "from": "event::PedestalCommunicationLogListener::handleEvent",
+  "to": "event::PedestalCommunicationLogListener::handleEvent::<EventTask$anon@55>::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/PedestalCommunicationLogListener.java:56",
+  "when": "always"
+ },
+ {
+  "from": "event::PedestalCommunicationLogListener::handleEvent::<EventTask$anon@55>::handleEvent",
+  "to": "event::PedestalCommunicationLogListener::log",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/PedestalCommunicationLogListener.java:58",
+  "when": "always"
+ },
+ {
+  "from": "event::PowerSectionMisconfiguredEvent::getPowerSectionId",
+  "to": "event::EventAttribute::getLongValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/PowerSectionMisconfiguredEvent.java:20",
+  "when": "always"
+ },
+ {
+  "from": "event::PowerSectionMisconfiguredListener::handleEvent",
+  "to": "event::PowerSectionMisconfiguredListener::handleEvent::<EventTask$anon@33>::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/PowerSectionMisconfiguredListener.java:34",
+  "when": "always"
+ },
+ {
+  "from": "event::PowerSectionMisconfiguredListener::handleEvent::<EventTask$anon@33>::handleEvent",
+  "to": "monitoring::PedestalMailService::sendPowerSectionMisconfiguredMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/PowerSectionMisconfiguredListener.java:37",
+  "when": "always"
+ },
+ {
+  "from": "event::PowerSectionMisconfiguredListener::handleEvent::<EventTask$anon@33>::handleEvent",
+  "to": "event::PowerSectionMisconfiguredEvent::getPowerSectionId",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/PowerSectionMisconfiguredListener.java:39",
+  "when": "always"
+ },
+ {
+  "from": "event::PowerSectionMisconfiguredListener::handleEvent::<EventTask$anon@33>::handleEvent",
+  "to": "event::EventAttribute::getIntegerValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/PowerSectionMisconfiguredListener.java:40",
+  "when": "always"
+ },
+ {
+  "from": "event::PowerSectionMisconfiguredListener::handleEvent::<EventTask$anon@33>::handleEvent",
+  "to": "event::PowerSectionMisconfiguredEvent::getProblem",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/PowerSectionMisconfiguredListener.java:41",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPayErrorListener::handleEvent",
+  "to": "event::QrPayErrorListener::handleEvent::<EventTask$anon@33>::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPayErrorListener.java:34",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPayErrorListener::handleEvent::<EventTask$anon@33>::handleEvent",
+  "to": "event::EventAttribute::getLongValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPayErrorListener.java:37",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPayErrorListener::handleEvent::<EventTask$anon@33>::handleEvent",
+  "to": "monitoring::PedestalMailService::sendQrPayErrorMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPayErrorListener.java:37",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPayErrorListener::handleEvent::<EventTask$anon@33>::handleEvent",
+  "to": "event::EventAttribute::getStringValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPayErrorListener.java:39",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPaySupplyStartedListener::handleEvent",
+  "to": "event::EventAttribute::getStringValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPaySupplyStartedListener.java:38",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPaySupplyStartedListener::handleEvent",
+  "to": "event::QrPaySupplyStartedListener::handleEvent::<EventTask$anon@42>::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPaySupplyStartedListener.java:43",
+  "when": "processId != null",
+  "quote": "if (processId == null) {",
+  "at": 39
+ },
+ {
+  "from": "event::QrPaySupplyStartedListener::handleEvent::<EventTask$anon@42>::handleEvent",
+  "to": "qrpay::QrPayProcessSupervisor::onSupplyStarted",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPaySupplyStartedListener.java:46",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPaySupplyStartedListener::handleEvent::<EventTask$anon@42>::handleEvent",
+  "to": "event::EventAttribute::getLongValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPaySupplyStartedListener.java:47",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPaySupplyStartedListener::handleEvent::<EventTask$anon@42>::handleEvent",
+  "to": "event::EventAttribute::getIntegerValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPaySupplyStartedListener.java:48",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPaySupplyStoppedListener::handleEvent",
+  "to": "event::EventAttribute::getStringValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPaySupplyStoppedListener.java:38",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPaySupplyStoppedListener::handleEvent",
+  "to": "event::QrPaySupplyStoppedListener::handleEvent::<EventTask$anon@42>::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPaySupplyStoppedListener.java:43",
+  "when": "processId != null",
+  "quote": "if (processId == null) {",
+  "at": 39
+ },
+ {
+  "from": "event::QrPaySupplyStoppedListener::handleEvent::<EventTask$anon@42>::handleEvent",
+  "to": "qrpay::QrPayProcessSupervisor::onSupplyStopped",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPaySupplyStoppedListener.java:46",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPaySupplyStoppedListener::handleEvent::<EventTask$anon@42>::handleEvent",
+  "to": "event::EventAttribute::getLongValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPaySupplyStoppedListener.java:47",
+  "when": "always"
+ },
+ {
+  "from": "event::QrPaySupplyStoppedListener::handleEvent::<EventTask$anon@42>::handleEvent",
+  "to": "event::EventAttribute::getIntegerValue",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/QrPaySupplyStoppedListener.java:48",
+  "when": "always"
+ },
+ {
+  "from": "event::UserinfoSummaryRefreshListener::handleEvent",
+  "to": "event::UserinfoSummaryRefreshListener::handleEvent::<EventTask$anon@45>::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/UserinfoSummaryRefreshListener.java:46",
+  "when": "refreshPending.compareAndSet(false, true) succeeds (no refresh already pending)",
+  "quote": "if (!refreshPending.compareAndSet(false, true)) {",
+  "at": 41
+ },
+ {
+  "from": "event::UserinfoSummaryRefreshListener::handleEvent::<EventTask$anon@45>::handleEvent",
+  "to": "user::UserinfoSummaryService::refresh",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/UserinfoSummaryRefreshListener.java:49",
+  "when": "always"
+ },
+ {
+  "from": "event::WelcomeCardAdoptionListener::handleEvent",
+  "to": "event::WelcomeCardAdoptionListener::handleEvent::<EventTask$anon@36>::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/WelcomeCardAdoptionListener.java:37",
+  "when": "always"
+ },
+ {
+  "from": "event::WelcomeCardAdoptionListener::handleEvent::<EventTask$anon@36>::handleEvent",
+  "to": "event::CheckWelcomeCardAdoptionEvent::getPedestalCode",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/WelcomeCardAdoptionListener.java:39",
+  "when": "always"
+ },
+ {
+  "from": "event::WelcomeCardAdoptionListener::handleEvent::<EventTask$anon@36>::handleEvent",
+  "to": "event::CheckWelcomeCardAdoptionEvent::getRfid",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/WelcomeCardAdoptionListener.java:40",
+  "when": "always"
+ },
+ {
+  "from": "event::WelcomeCardAdoptionListener::handleEvent::<EventTask$anon@36>::handleEvent",
+  "to": "group.attribute::WelcomeCardAdoptionService::checkAndAdopt",
+  "evidence": "campsite-core/src/main/java/io/pillopl/event/WelcomeCardAdoptionListener.java:42",
+  "when": "always"
+ },
+ {
+  "from": "group.attribute::WelcomeCardAdoptionService::checkAndAdopt",
+  "to": "card::HouseCardService::saveHouseCard",
+  "evidence": "campsite-core/src/main/java/io/pillopl/group/attribute/WelcomeCardAdoptionService.java:97",
+  "when": "pedestal != null and pedestal.getGroup() != null and checkCard(card) and checkPedestal(pedestal)",
+  "quote": "if (checkCard(card) && checkPedestal(pedestal)) {",
+  "at": 93
+ },
+ {
+  "from": "infrastructure::AffiliatePedestalService::decommission",
+  "to": "infrastructure::DecommissioningNotifier::pedestalBackToSupplier",
+  "evidence": "campsite-core/src/main/java/io/pillopl/infrastructure/AffiliatePedestalService.java:310",
+  "when": "affiliateGroup == null or (userMarket != null and not excludeMarkets.contains(userMarket))",
+  "quote": "if (affiliateGroup == null || (userMarket != null && !excludeMarkets.contains(userMarket))) {",
+  "at": 309
+ },
+ {
+  "from": "infrastructure::CommissioningApiService::decommissionPedestal",
+  "to": "infrastructure::AffiliatePedestalService::decommission",
+  "evidence": "campsite-core/src/main/java/io/pillopl/infrastructure/CommissioningApiService.java:206",
+  "when": "pedestal != null and Boolean.TRUE.equals(affiliatePedestalService.isCommissioned(pedestal.getId()))",
+  "quote": "if (!Boolean.TRUE.equals(affiliatePedestalService.isCommissioned(pedestal.getId()))) {",
+  "at": 203
+ },
+ {
+  "from": "infrastructure::DecommissioningNotifier::pedestalBackToSupplier",
+  "to": "monitoring::PedestalMailService::pedestalBackToSupplier",
+  "evidence": "campsite-core/src/main/java/io/pillopl/infrastructure/DecommissioningNotifier.java:11",
+  "when": "always"
+ },
+ {
+  "from": "infrastructure::PedestalService::requestStatus",
+  "to": "supply::RemoteSupplyControl::requestStatus",
+  "evidence": "campsite-core/src/main/java/io/pillopl/infrastructure/PedestalService.java:424",
+  "when": "always"
+ },
+ {
+  "from": "infrastructure::PedestalService::resetFault",
+  "to": "supply::RemoteSupplyControl::resetBreaker",
+  "evidence": "campsite-core/src/main/java/io/pillopl/infrastructure/PedestalService.java:449",
+  "when": "(status == FAULTED or status == BREAKER_TRIPPED) and remoteReset",
+  "quote": "if (remoteReset && !remoteSupplyControl.resetBreaker(pedestal, socket.getSocketNo())) {",
+  "at": 449
+ },
+ {
+  "from": "infrastructure::PedestalService::resendFaultMail",
+  "to": "monitoring::PedestalMailService::sendErrorMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/infrastructure/PedestalService.java:479",
+  "when": "socketStatusLogDao.findLastFaultBySocketId(...) returns a fault",
+  "quote": ".stream().findFirst().orElseThrow(() -> new IllegalStateException(String.format(",
+  "at": 476
+ },
+ {
+  "from": "mail::MailService::sendErrorMail",
+  "to": "mail::MailService::sendTemplateMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/mail/MailService.java:111",
+  "when": "developerEmail != null and not developerEmail.isBlank()",
+  "quote": "if (developerEmail == null || developerEmail.isBlank()) {",
+  "at": 105
+ },
+ {
+  "from": "mail::MailService::sendTemplateMail",
+  "to": "mail::MailService::sendMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/mail/MailService.java:61",
+  "when": "always"
+ },
+ {
+  "from": "mail::MailService::sendErrorMail",
+  "to": "mail::MailService::sendErrorMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/mail/MailService.java:96",
+  "when": "always"
+ },
+ {
+  "from": "monitoring::MonitoringApiService::requestStatus",
+  "to": "infrastructure::PedestalService::requestStatus",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/MonitoringApiService.java:190",
+  "when": "socketNo == null or (socket != null and not socket.isDeleted())",
+  "quote": "if (socket == null || socket.isDeleted()) {",
+  "at": 186
+ },
+ {
+  "from": "monitoring::MonitoringApiService::resetFault",
+  "to": "infrastructure::PedestalService::resetFault",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/MonitoringApiService.java:205",
+  "when": "always"
+ },
+ {
+  "from": "monitoring::MonitoringApiService::resendFaultMail",
+  "to": "infrastructure::PedestalService::resendFaultMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/MonitoringApiService.java:220",
+  "when": "always"
+ },
+ {
+  "from": "monitoring::PedestalMailService::sendErrorMail",
+  "to": "mail::MailService::sendTemplateMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/PedestalMailService.java:107",
+  "when": "always"
+ },
+ {
+  "from": "monitoring::PedestalMailService::sendTimeoutMail",
+  "to": "mail::MailService::sendTemplateMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/PedestalMailService.java:121",
+  "when": "always"
+ },
+ {
+  "from": "monitoring::PedestalMailService::sendStatusMail",
+  "to": "mail::MailService::sendTemplateMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/PedestalMailService.java:154",
+  "when": "always"
+ },
+ {
+  "from": "monitoring::PedestalMailService::pedestalBackToSupplier",
+  "to": "mail::MailService::sendTemplateMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/PedestalMailService.java:166",
+  "when": "always"
+ },
+ {
+  "from": "monitoring::PedestalMailService::sendPowerSectionMisconfiguredMail",
+  "to": "mail::MailService::sendTemplateMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/PedestalMailService.java:188",
+  "when": "always"
+ },
+ {
+  "from": "monitoring::PedestalMailService::sendQrPayErrorMail",
+  "to": "mail::MailService::sendTemplateMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/PedestalMailService.java:206",
+  "when": "always"
+ },
+ {
+  "from": "monitoring::PedestalStateService::sendEmail",
+  "to": "monitoring::PedestalMailService::sendTimeoutMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/PedestalStateService.java:123",
+  "when": "always"
+ },
+ {
+  "from": "monitoring::PedestalStateService::timeoutPedestals",
+  "to": "monitoring::PedestalStateService::sendEmail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/PedestalStateService.java:72",
+  "when": "i < Math.min(states.size(), MAX_PEDESTALS_TO_TIMEOUT) and state.checkTimeout(now, silenceLimitMinutes)",
+  "quote": "if (state.checkTimeout(now, silenceLimitMinutes)) {",
+  "at": 69
+ },
+ {
+  "from": "monitoring::SocketStateTaskWorker::monitorSocket",
+  "to": "monitoring::SocketStateTaskWorker::sendMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/SocketStateTaskWorker.java:126",
+  "when": "params != null and socket != null and errorChangedSinceLastReport(params, socket, formerErrorFlags)",
+  "quote": "if (errorChangedSinceLastReport(params, socket, formerErrorFlags)) {",
+  "at": 120
+ },
+ {
+  "from": "monitoring::SocketStateTaskWorker::sendMail",
+  "to": "monitoring::PedestalMailService::sendErrorMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/monitoring/SocketStateTaskWorker.java:227",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::authorize",
+  "to": "card::Authorization::authenticate",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:119",
+  "when": "request.socketNo() != null",
+  "quote": "request.socketNo() != null",
+  "at": 118
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::boot",
+  "to": "pedestallink.v1::PedestalLinkServiceV1::createBootEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:139",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::createBootEvent",
+  "to": "event::PedestalCommunicationLogListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:167",
+  "when": "pedestal != null",
+  "quote": "if (pedestal != null) {",
+  "at": 152
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::supplyStarted",
+  "to": "supply::SupplyControlUnitImpl::startSupply",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:205",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::supplyStopped",
+  "to": "supply::SupplyControlUnitImpl::stopSupply",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:227",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::supplyStopped",
+  "to": "pedestallink.v1::PedestalLinkServiceV1::monitor",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:233",
+  "when": "session != null",
+  "quote": "if (session != null) {",
+  "at": 232
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::monitor",
+  "to": "monitoring::SocketStateTaskWorker::monitorSocket",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:244",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::socketStatus",
+  "to": "monitoring::SocketStateTaskWorker::monitorSocket",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:269",
+  "when": "pedestal != null and socket != null",
+  "quote": "if (socket == null) {",
+  "at": 260
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::meterReadings",
+  "to": "pedestallink.v1::PedestalLinkServiceV1::processMeterReadings",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:304",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::processMeterReadings",
+  "to": "monitoring::SocketStateTaskWorker::monitorSocket",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:322",
+  "when": "request.readings() != null and meterKwh != null, for each meterReading in request.readings()",
+  "quote": "if (meterKwh == null) {",
+  "at": 315
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::firmwareStatus",
+  "to": "monitoring::PedestalMailService::sendStatusMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:335",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v1::PedestalLinkServiceV1::diagnosticsStatus",
+  "to": "monitoring::PedestalMailService::sendStatusMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v1/PedestalLinkServiceV1.java:352",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::authorize",
+  "to": "card::Authorization::authenticate",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:134",
+  "when": "request.socketNo() != null",
+  "quote": "AuthorizationResult authorizationResult = request.socketNo() != null",
+  "at": 133
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::boot",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::createBootEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:154",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::createBootEvent",
+  "to": "event::PedestalCommunicationLogListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:183",
+  "when": "pedestal != null",
+  "quote": "if (pedestal != null) {",
+  "at": 168
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::supplyStarted",
+  "to": "supply::SupplyControlUnitImpl::startSupply",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:225",
+  "when": "socket != null",
+  "quote": "if (socket == null) {",
+  "at": 218
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::supplyStopped",
+  "to": "supply::SupplyControlUnitImpl::stopSupply",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:247",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::supplyStopped",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::monitor",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:253",
+  "when": "session != null",
+  "quote": "if (session != null) {",
+  "at": 252
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::monitor",
+  "to": "monitoring::SocketStateTaskWorker::monitorSocket",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:264",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::socketStatus",
+  "to": "monitoring::SocketStateTaskWorker::monitorSocket",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:299",
+  "when": "pedestalCode != null and socket != null",
+  "quote": "if (socket == null) {",
+  "at": 287
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::socketStatus",
+  "to": "event::EventRetryService::sendOrRetryLater",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:320",
+  "when": "pedestalCode != null and socket != null",
+  "quote": "if (socket == null) {",
+  "at": 287
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::meterReadings",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::processMeterReadings",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:370",
+  "when": "socket != null",
+  "quote": "if (socket == null) {",
+  "at": 365
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::processMeterReadings",
+  "to": "monitoring::SocketStateTaskWorker::monitorSocket",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:388",
+  "when": "request.readings() != null and meterKwh != null for each meterReading",
+  "quote": "if (meterKwh == null) {",
+  "at": 381
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::firmwareStatus",
+  "to": "monitoring::PedestalMailService::sendStatusMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:401",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::diagnosticsStatus",
+  "to": "monitoring::PedestalMailService::sendStatusMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:418",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v2::PedestalLinkServiceV2::vendorData",
+  "to": "event::EventRetryService::sendOrRetryLater",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v2/PedestalLinkServiceV2.java:451",
+  "when": "request.vendorId() != null and request.vendorId().equalsIgnoreCase(manufacturer) and request.messageId() != null and not request.messageId().isBlank()",
+  "quote": "if (request.messageId() == null || request.messageId().isBlank()) {",
+  "at": 441
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkServiceV3::mailStatus",
+  "to": "monitoring::PedestalMailService::sendStatusMail",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkServiceV3.java:266",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkV3Handler::Boot::processRequest",
+  "to": "event::EventRetryService::sendOrRetryLater",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkV3Handler.java:118",
+  "when": "pedestal != null",
+  "quote": "if (pedestal != null) {",
+  "at": 105
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkV3Handler::SupplyStarted::processRequest",
+  "to": "supply::SupplyControlUnitImpl::startSupply",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkV3Handler.java:158",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkV3Handler::SupplyStopped::processRequest",
+  "to": "supply::SupplyControlUnitImpl::stopSupply",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkV3Handler.java:184",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkV3Handler::SupplyStopped::processRequest",
+  "to": "monitoring::SocketStateTaskWorker::monitorSocket",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkV3Handler.java:191",
+  "when": "session != null",
+  "quote": "if (session != null) {",
+  "at": 189
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkV3Handler::SocketStatusHandler::processRequest",
+  "to": "monitoring::SocketStateTaskWorker::monitorSocket",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkV3Handler.java:237",
+  "when": "request.socketNo() != null and isSocket(socketNo)",
+  "quote": "if (isSocket(socketNo)) {",
+  "at": 231
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkV3Handler::SocketStatusHandler::processRequest",
+  "to": "event::EventRetryService::sendOrRetryLater",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkV3Handler.java:257",
+  "when": "request.socketNo() != null",
+  "quote": "if (request.socketNo() == null) {",
+  "at": 218
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkV3Handler::MeterReadings::processRequest",
+  "to": "monitoring::SocketStateTaskWorker::monitorSocket",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkV3Handler.java:303",
+  "when": "request.readings() != null and meterKwh != null for each meterReading",
+  "quote": "if (meterKwh == null) {",
+  "at": 296
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkV3Handler::FirmwareStatus::processRequest",
+  "to": "pedestallink.v3::PedestalLinkServiceV3::mailStatus",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkV3Handler.java:319",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkV3Handler::DiagnosticsStatus::processRequest",
+  "to": "pedestallink.v3::PedestalLinkServiceV3::mailStatus",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkV3Handler.java:332",
+  "when": "always"
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkV3Handler::VendorData::processRequest",
+  "to": "event::EventRetryService::sendOrRetryLater",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkV3Handler.java:364",
+  "when": "request.vendorId() != null and request.vendorId().equalsIgnoreCase(manufacturer) and request.messageId() != null and not request.messageId().isBlank()",
+  "quote": "if (request.messageId() == null || request.messageId().isBlank()) {",
+  "at": 354
+ },
+ {
+  "from": "pedestallink.v3::PedestalLinkV3Handler::Authorize::processRequest",
+  "to": "card::Authorization::authenticate",
+  "evidence": "campsite-core/src/main/java/io/pillopl/pedestallink/v3/PedestalLinkV3Handler.java:76",
+  "when": "request.socketNo() != null",
+  "quote": "AuthorizationResult authorizationResult = request.socketNo() != null",
+  "at": 75
+ },
+ {
+  "from": "power::PowerSectionService::isWithinSectionBudget",
+  "to": "power::PowerSectionService::alert",
+  "evidence": "campsite-core/src/main/java/io/pillopl/power/PowerSectionService.java:135",
+  "when": "socket != null and section != null and algorithm != null and algorithm.isWithinBudget throws RuntimeException",
+  "quote": "} catch (RuntimeException e) {",
+  "at": 132
+ },
+ {
+  "from": "power::PowerSectionService::alert",
+  "to": "event::PowerSectionMisconfiguredListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/power/PowerSectionService.java:414",
+  "when": "always"
+ },
+ {
+  "from": "power::SectionPowerBudget::isWithinSectionBudget",
+  "to": "power::PowerSectionService::isWithinSectionBudget",
+  "evidence": "campsite-core/src/main/java/io/pillopl/power/SectionPowerBudget.java:15",
+  "when": "always"
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::startQrPay",
+  "to": "qrpay.state::QrPayState::handleError",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:140",
+  "when": "priceInformation == null",
+  "quote": "if (priceInformation == null) {",
+  "at": 139
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::startQrPay",
+  "to": "card::Authorization::authenticate",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:149",
+  "when": "qrPayProcessService.findCurrentByOrderReference(reference) == null and socket != null and not socket.isDeleted() and pedestal != null and not pedestal.isDeleted() and priceInformation != null and not qrPayProcessService.hasOtherOpenProcess(socket.getId(), processId)",
+  "quote": "if (qrPayProcessService.hasOtherOpenProcess(socket.getId(), processId)) {",
+  "at": 143
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::startQrPay",
+  "to": "qrpay.state::QrPayStartRequestedState::remoteSupplyStart",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:156",
+  "when": "priceInformation != null and not qrPayProcessService.hasOtherOpenProcess(socket.getId(), processId) and authorizationResult.getStatus() == ValidationStatus.ACCEPTED",
+  "quote": "if (authorizationResult.getStatus() != ValidationStatus.ACCEPTED) {",
+  "at": 151
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::stopQrPay",
+  "to": "qrpay.state::QrPayStopRequestedState::remoteSupplyStop",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:171",
+  "when": "always"
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::cancelQrPayProcess",
+  "to": "qrpay.state::QrPayState::handleError",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:263",
+  "when": "not last.archived() and refusal == null and current.getStateName() in (START_REQUESTED, SOCKET_START_WAITING, SOCKET_STOP_WAITING)",
+  "quote": "case START_REQUESTED, SOCKET_START_WAITING, SOCKET_STOP_WAITING ->",
+  "at": 262
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::cancelQrPayProcess",
+  "to": "qrpay.state::QrPayStopRequestedState::remoteSupplyStop",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:266",
+  "when": "not last.archived() and refusal == null and current.getStateName() in (SOCKET_START_RECEIVED, START_CONFIRMED, ERROR)",
+  "quote": "case SOCKET_START_RECEIVED, START_CONFIRMED, ERROR -> {",
+  "at": 264
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::onSupplyStarted",
+  "to": "qrpay.state::QrPayState::supplyStarted",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:408",
+  "when": "state != null",
+  "quote": "if (state == null) {",
+  "at": 405
+ },
+ {
+  "from": "qrpay::QrPayProcessSupervisor::onSupplyStopped",
+  "to": "qrpay.state::QrPayState::handleError",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/QrPayProcessSupervisor.java:432",
+  "when": "state != null and state.getStateName() == SOCKET_STOP_RECEIVED and state.calculate() stays in CALCULATION_REQUESTED and attempt >= MAX_SIGNAL_ATTEMPTS",
+  "quote": "if (attempt >= MAX_SIGNAL_ATTEMPTS) {",
+  "at": 431
+ },
+ {
+  "from": "qrpay.state::QrPayStartRequestedState::remoteSupplyStart",
+  "to": "supply::RemoteSupplyControl::remoteSupplyStart",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/state/QrPayStartRequestedState.java:33",
+  "when": "socket != null and pedestal != null and socket.getSocketNo() != null",
+  "quote": "if (socket == null || pedestal == null || socket.getSocketNo() == null) {",
+  "at": 26
+ },
+ {
+  "from": "qrpay.state::QrPayState::handleError",
+  "to": "qrpay.state::QrPayState::sendErrorEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/state/QrPayState.java:146",
+  "when": "always"
+ },
+ {
+  "from": "qrpay.state::QrPayState::unsupported",
+  "to": "qrpay.state::QrPayState::handleError",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/state/QrPayState.java:157",
+  "when": "always"
+ },
+ {
+  "from": "qrpay.state::QrPayState::sendErrorEvent",
+  "to": "event::QrPayErrorListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/state/QrPayState.java:168",
+  "when": "always"
+ },
+ {
+  "from": "qrpay.state::QrPayState::supplyStarted",
+  "to": "qrpay.state::QrPayState::unsupported",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/state/QrPayState.java:81",
+  "when": "always"
+ },
+ {
+  "from": "qrpay.state::QrPayStopRequestedState::remoteSupplyStop",
+  "to": "qrpay.state::QrPayState::handleError",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/state/QrPayStopRequestedState.java:20",
+  "when": "process.getTransactionId() == null",
+  "quote": "if (process.getTransactionId() == null) {",
+  "at": 19
+ },
+ {
+  "from": "qrpay.state::QrPayStopRequestedState::remoteSupplyStop",
+  "to": "supply::RemoteSupplyControl::remoteSupplyStop",
+  "evidence": "campsite-core/src/main/java/io/pillopl/qrpay/state/QrPayStopRequestedState.java:24",
+  "when": "process.getTransactionId() != null and pedestal != null",
+  "quote": "pedestal == null",
+  "at": 24
+ },
+ {
+  "from": "supply::RemoteSupplyControl::remoteSupplyStart",
+  "to": "pedestallink::PedestalLinkClientDispatcher::remoteSupplyStart",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/RemoteSupplyControl.java:14",
+  "when": "always"
+ },
+ {
+  "from": "supply::RemoteSupplyControl::remoteSupplyStop",
+  "to": "pedestallink::PedestalLinkClientDispatcher::remoteSupplyStop",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/RemoteSupplyControl.java:19",
+  "when": "always"
+ },
+ {
+  "from": "supply::RemoteSupplyControl::requestStatus",
+  "to": "pedestallink::PedestalLinkClientDispatcher::requestStatus",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/RemoteSupplyControl.java:26",
+  "when": "always"
+ },
+ {
+  "from": "supply::RemoteSupplyControl::resetBreaker",
+  "to": "pedestallink::PedestalLinkClientDispatcher::resetBreaker",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/RemoteSupplyControl.java:33",
+  "when": "always"
+ },
+ {
+  "from": "supply::SupplyApiService::startSupply",
+  "to": "supply::SupplyControlUnitImpl::requestSupplyStart",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyApiService.java:114",
+  "when": "cardRfid != null and not cardRfid.isBlank()",
+  "quote": "if (cardRfid == null || cardRfid.isBlank()) {",
+  "at": 110
+ },
+ {
+  "from": "supply::SupplyApiService::stopSupply",
+  "to": "supply::SupplyControlUnitImpl::requestSupplyStop",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyApiService.java:127",
+  "when": "always"
+ },
+ {
+  "from": "supply::SupplyApiService::closeStaleSession",
+  "to": "supply::SupplyControlUnitImpl::closeStaleSession",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyApiService.java:139",
+  "when": "always"
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::startSupply",
+  "to": "supply::SupplyControlUnitImpl::createSupplyStartedEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:155",
+  "when": "status == ValidationStatus.ACCEPTED and not alreadyProcessed (sessionManager.findSessionFor(...) == null)",
+  "quote": "if (alreadyProcessed) {",
+  "at": 146
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::stopSupply",
+  "to": "supply::SupplyControlUnitImpl::finishSession",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:211",
+  "when": "transactionId != null and session != null and session.isActive()",
+  "quote": "if (session == null || !session.isActive()) {",
+  "at": 179
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::closeStaleSessions",
+  "to": "supply::SupplyControlUnitImpl::closeCheckedOutSessions",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:227",
+  "when": "always"
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::closeStaleSession",
+  "to": "supply::SupplyControlUnitImpl::closeSession",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:258",
+  "when": "session != null and session.isActive() and stale",
+  "quote": "if (!stale) {",
+  "at": 254
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::requestSupplyStart",
+  "to": "supply::RemoteSupplyControl::remoteSupplyStart",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:280",
+  "when": "pedestal.isRemoteControl() and sessionManager.getActiveSession(socket) == null and validationResult.getStatus() == ValidationStatus.ACCEPTED",
+  "quote": "if (validationResult.getStatus() != ValidationStatus.ACCEPTED) {",
+  "at": 276
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::requestSupplyStop",
+  "to": "supply::RemoteSupplyControl::remoteSupplyStop",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:299",
+  "when": "session.isActive() and pedestal.isRemoteControl()",
+  "quote": "if (!session.isActive()) {",
+  "at": 294
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::closeCheckedOutSessions",
+  "to": "supply::SupplyControlUnitImpl::closeInOwnTransaction",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:345",
+  "when": "finder != null and not sessions.isEmpty() and checkedOut.contains(session.getStayId()) for a session in sessions",
+  "quote": "if (checkedOut.contains(session.getStayId()) && closeInOwnTransaction(session.getId(),",
+  "at": 345
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::closeInOwnTransaction",
+  "to": "supply::SupplyControlUnitImpl::closeSession",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:367",
+  "when": "always"
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::closeSession",
+  "to": "supply::SupplyControlUnitImpl::finishSession",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:389",
+  "when": "session != null and session.isActive()",
+  "quote": "if (session == null || !session.isActive()) {",
+  "at": 377
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::finishSession",
+  "to": "supply::SupplyControlUnitImpl::saveConsumption",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:418",
+  "when": "always"
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::finishSession",
+  "to": "supply::SupplyControlUnitImpl::createSupplyStoppedEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:421",
+  "when": "always"
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::saveConsumption",
+  "to": "consumption::ConsumptionRecordWriteService::createConsumptionRecord",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:432",
+  "when": "always"
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::createSupplyStartedEvent",
+  "to": "event::QrPaySupplyStartedListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:603",
+  "when": "always"
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::createSupplyStoppedEvent",
+  "to": "event::PedestalCommunicationLogListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:626",
+  "when": "always"
+ },
+ {
+  "from": "supply::SupplyControlUnitImpl::createSupplyStoppedEvent",
+  "to": "event::QrPaySupplyStoppedListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/supply/SupplyControlUnitImpl.java:626",
+  "when": "always"
+ },
+ {
+  "from": "user::UserApiService::createUser",
+  "to": "event::UserinfoSummaryRefreshListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/user/UserApiService.java:125",
+  "when": "always"
+ },
+ {
+  "from": "user::UserApiService::updateUser",
+  "to": "event::UserinfoSummaryRefreshListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/user/UserApiService.java:146",
+  "when": "(self or principal.hasRight(USER_ADMIN)) and email != null and not email.value().equalsIgnoreCase(user.getEmail())",
+  "quote": "if (email != null && !email.value().equalsIgnoreCase(user.getEmail())) {",
+  "at": 144
+ },
+ {
+  "from": "user::UserApiService::setupAffiliateOwner",
+  "to": "event::UserinfoSummaryRefreshListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/user/UserApiService.java:167",
+  "when": "always"
+ },
+ {
+  "from": "user::UserApiService::setPassword",
+  "to": "event::UserinfoSummaryRefreshListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/user/UserApiService.java:247",
+  "when": "self or principal.hasRight(UserrightName.USER_ADMIN.name())",
+  "quote": "if (!self && !principal.hasRight(UserrightName.USER_ADMIN.name())) {",
+  "at": 242
+ },
+ {
+  "from": "user::UserApiService::changeUserStatus",
+  "to": "event::UserinfoSummaryRefreshListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/user/UserApiService.java:261",
+  "when": "always"
+ },
+ {
+  "from": "user::UserApiService::replaceUserRoles",
+  "to": "event::UserinfoSummaryRefreshListener::handleEvent",
+  "evidence": "campsite-core/src/main/java/io/pillopl/user/UserApiService.java:274",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.administration::AdministrationWebService::refreshUserSummary",
+  "to": "api::AdministrationApi::refreshUserSummary",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/administration/AdministrationWebService.java:61",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.card::CardWebService::sendLocalCardList",
+  "to": "api::CardApi::sendLocalCardList",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/card/CardWebService.java:89",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.commissioning::CommissioningWebService::decommissionPedestal",
+  "to": "api::CommissioningApi::decommissionPedestal",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/commissioning/CommissioningWebService.java:90",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.housecard::HouseCardWebService::saveHouseCard",
+  "to": "api::HouseCardApi::saveHouseCard",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/housecard/HouseCardWebService.java:35",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.housecard::HouseCardWebService::deleteHouseCard",
+  "to": "api::HouseCardApi::deleteHouseCard",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/housecard/HouseCardWebService.java:44",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.housecard::HouseCardWebService::changeHouseCardStatus",
+  "to": "api::HouseCardApi::changeHouseCardStatus",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/housecard/HouseCardWebService.java:55",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.monitoring::MonitoringWebService::requestStatus",
+  "to": "api::MonitoringApi::requestStatus",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/monitoring/MonitoringWebService.java:69",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.monitoring::MonitoringWebService::resetFault",
+  "to": "api::MonitoringApi::resetFault",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/monitoring/MonitoringWebService.java:76",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.monitoring::MonitoringWebService::resendFaultMail",
+  "to": "api::MonitoringApi::resendFaultMail",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/monitoring/MonitoringWebService.java:83",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.qrpay::QrPayWebService::startQrPay",
+  "to": "api::QrPayApi::startQrPay",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/qrpay/QrPayWebService.java:25",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.qrpay::QrPayWebService::stopQrPay",
+  "to": "api::QrPayApi::stopQrPay",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/qrpay/QrPayWebService.java:32",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.qrpayconsole::QrPayConsoleWebService::cancelQrPayProcess",
+  "to": "api::QrPayConsoleApi::cancelQrPayProcess",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/qrpayconsole/QrPayConsoleWebService.java:49",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.supply::SupplyWebService::startSupply",
+  "to": "api::SupplyApi::startSupply",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/supply/SupplyWebService.java:43",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.supply::SupplyWebService::stopSupply",
+  "to": "api::SupplyApi::stopSupply",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/supply/SupplyWebService.java:50",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.supply::SupplyWebService::closeStaleSession",
+  "to": "api::SupplyApi::closeStaleSession",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/supply/SupplyWebService.java:57",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.user::UserWebService::createUser",
+  "to": "api::UserApi::createUser",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/user/UserWebService.java:36",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.user::UserWebService::updateUser",
+  "to": "api::UserApi::updateUser",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/user/UserWebService.java:43",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.user::UserWebService::setupAffiliateOwner",
+  "to": "api::UserApi::setupAffiliateOwner",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/user/UserWebService.java:52",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.user::UserWebService::setPassword",
+  "to": "api::UserApi::setPassword",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/user/UserWebService.java:82",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.user::UserWebService::changeUserStatus",
+  "to": "api::UserApi::changeUserStatus",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/user/UserWebService.java:89",
+  "when": "always"
+ },
+ {
+  "from": "webservice.console.user::UserWebService::replaceUserRoles",
+  "to": "api::UserApi::replaceUserRoles",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/console/user/UserWebService.java:96",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v1::PedestalLinkV1WebService::meterReadings",
+  "to": "pedestallink.v1::PedestalLinkServiceV1::meterReadings",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v1/PedestalLinkV1WebService.java:101",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v1::PedestalLinkV1WebService::firmwareStatus",
+  "to": "pedestallink.v1::PedestalLinkServiceV1::firmwareStatus",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v1/PedestalLinkV1WebService.java:109",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v1::PedestalLinkV1WebService::diagnosticsStatus",
+  "to": "pedestallink.v1::PedestalLinkServiceV1::diagnosticsStatus",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v1/PedestalLinkV1WebService.java:117",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v1::PedestalLinkV1WebService::authorize",
+  "to": "pedestallink.v1::PedestalLinkServiceV1::authorize",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v1/PedestalLinkV1WebService.java:46",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v1::PedestalLinkV1WebService::boot",
+  "to": "pedestallink.v1::PedestalLinkServiceV1::boot",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v1/PedestalLinkV1WebService.java:55",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v1::PedestalLinkV1WebService::supplyStarted",
+  "to": "pedestallink.v1::PedestalLinkServiceV1::supplyStarted",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v1/PedestalLinkV1WebService.java:71",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v1::PedestalLinkV1WebService::supplyStopped",
+  "to": "pedestallink.v1::PedestalLinkServiceV1::supplyStopped",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v1/PedestalLinkV1WebService.java:82",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v1::PedestalLinkV1WebService::socketStatus",
+  "to": "pedestallink.v1::PedestalLinkServiceV1::socketStatus",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v1/PedestalLinkV1WebService.java:93",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v2::PedestalLinkV2WebService::meterReadings",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::meterReadings",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v2/PedestalLinkV2WebService.java:105",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v2::PedestalLinkV2WebService::firmwareStatus",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::firmwareStatus",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v2/PedestalLinkV2WebService.java:113",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v2::PedestalLinkV2WebService::diagnosticsStatus",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::diagnosticsStatus",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v2/PedestalLinkV2WebService.java:121",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v2::PedestalLinkV2WebService::vendorData",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::vendorData",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v2/PedestalLinkV2WebService.java:128",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v2::PedestalLinkV2WebService::authorize",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::authorize",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v2/PedestalLinkV2WebService.java:50",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v2::PedestalLinkV2WebService::boot",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::boot",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v2/PedestalLinkV2WebService.java:59",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v2::PedestalLinkV2WebService::supplyStarted",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::supplyStarted",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v2/PedestalLinkV2WebService.java:75",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v2::PedestalLinkV2WebService::supplyStopped",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::supplyStopped",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v2/PedestalLinkV2WebService.java:86",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v2::PedestalLinkV2WebService::socketStatus",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::socketStatus",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v2/PedestalLinkV2WebService.java:97",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::meterReadings",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::MeterReadings::processRequest",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:101",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::firmwareStatus",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::FirmwareStatus::processRequest",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:110",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::diagnosticsStatus",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::DiagnosticsStatus::processRequest",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:120",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::vendorData",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::VendorData::processRequest",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:127",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::authorize",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::Authorize::processRequest",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:50",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::boot",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::Boot::processRequest",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:58",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::supplyStarted",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::SupplyStarted::processRequest",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:74",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::supplyStopped",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::SupplyStopped::processRequest",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:83",
+  "when": "always"
+ },
+ {
+  "from": "webservice.pedestallink.v3::PedestalLinkV3WebService::socketStatus",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::SocketStatusHandler::processRequest",
+  "evidence": "campsite-endpoints/src/main/java/io/pillopl/webservice/pedestallink/v3/PedestalLinkV3WebService.java:93",
+  "when": "always"
+ },
+ {
+  "from": "demo::DemoPedestalSimulator::reportSupplyStopped",
+  "to": "pedestallink.v3::PedestalLinkV3Handler::SupplyStopped::processRequest",
+  "evidence": "campsite-server/src/main/java/io/pillopl/demo/DemoPedestalSimulator.java:133",
+  "when": "meterKwh != null and linkVersionOf(pedestalCode) == PedestalLinkVersion.V3",
+  "quote": "if (linkVersionOf(pedestalCode) == PedestalLinkVersion.V3) {",
+  "at": 132
+ },
+ {
+  "from": "demo::DemoPedestalSimulator::reportSupplyStopped",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::supplyStopped",
+  "evidence": "campsite-server/src/main/java/io/pillopl/demo/DemoPedestalSimulator.java:135",
+  "when": "meterKwh != null and linkVersionOf(pedestalCode) != PedestalLinkVersion.V3",
+  "quote": "if (linkVersionOf(pedestalCode) == PedestalLinkVersion.V3) {",
+  "at": 132
+ },
+ {
+  "from": "demo::DemoPedestalSimulator::reportSupplyStarted",
+  "to": "pedestallink.v2::PedestalLinkServiceV2::supplyStarted",
+  "evidence": "campsite-server/src/main/java/io/pillopl/demo/DemoPedestalSimulator.java:149",
+  "when": "linkVersionOf(pedestalCode) != PedestalLinkVersion.V3",
+  "quote": "if (linkVersionOf(pedestalCode) == PedestalLinkVersion.V3) {",
+  "at": 146
+ },
+ {
+  "from": "demo::DemoPedestalSimulator::requestSupplyStop",
+  "to": "demo::DemoPedestalSimulator::reportSupplyStopped",
+  "evidence": "campsite-server/src/main/java/io/pillopl/demo/DemoPedestalSimulator.java:89",
+  "when": "always"
+ },
+ {
+  "from": "demo::DemoPedestalSimulator::requestSupplyStart",
+  "to": "demo::DemoPedestalSimulator::reportSupplyStarted",
+  "evidence": "campsite-server/src/main/java/io/pillopl/demo/DemoPedestalSimulator.java:97",
+  "when": "always"
+ },
+ {
+  "from": "jobs::CloseSessionsOnCheckoutJob::executeInternal",
+  "to": "supply::SupplyControlUnitImpl::closeStaleSessions",
+  "evidence": "campsite-server/src/main/java/io/pillopl/jobs/CloseSessionsOnCheckoutJob.java:22",
+  "when": "always"
+ },
+ {
+  "from": "jobs::EventRetryJob::executeInternal",
+  "to": "event::EventRetryService::retryOpenEvents",
+  "evidence": "campsite-server/src/main/java/io/pillopl/jobs/EventRetryJob.java:26",
+  "when": "always"
+ },
+ {
+  "from": "jobs::GroupValidityControlJob::executeInternal",
+  "to": "mail::MailService::sendErrorMail",
+  "evidence": "campsite-server/src/main/java/io/pillopl/jobs/GroupValidityControlJob.java:30",
+  "when": "!errors.isEmpty()",
+  "quote": "if (!errors.isEmpty()) {",
+  "at": 29
+ },
+ {
+  "from": "jobs::LocalCardListDistributionJob::executeInternal",
+  "to": "card::LocalCardListDistributionService::distribute",
+  "evidence": "campsite-server/src/main/java/io/pillopl/jobs/LocalCardListDistributionJob.java:22",
+  "when": "always"
+ },
+ {
+  "from": "jobs::PedestalHeartbeatTimeoutJob::executeInternal",
+  "to": "monitoring::PedestalStateService::timeoutPedestals",
+  "evidence": "campsite-server/src/main/java/io/pillopl/jobs/PedestalHeartbeatTimeoutJob.java:27",
+  "when": "always"
+ },
+ {
+  "from": "jobs::UserinfoSummaryRefreshJob::executeInternal",
+  "to": "user::UserinfoSummaryService::refresh",
+  "evidence": "campsite-server/src/main/java/io/pillopl/jobs/UserinfoSummaryRefreshJob.java:22",
+  "when": "always"
+ }
+]
